@@ -1,0 +1,10 @@
+# The peripherals used by this project, copied from Hubris's
+# `chips/stm32h7/chip.toml`.
+
+[rcc]
+address = 0x58024400
+size = 1024
+
+[gpios]
+address = 0x58020000
+size = 0x4000

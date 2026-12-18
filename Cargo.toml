@@ -1,0 +1,39 @@
+[workspace]
+members = [
+    "app/*",
+    "build/*",
+    "drv/*",
+    "task/*",
+]
+resolver = "2"
+
+# We don't inherit profiles from the hubris workspace, so we'll need to define
+# our own here. These *also* do not override the settings for crates in the
+# hubris workspace.
+[profile.release]
+codegen-units = 1 # better optimizations
+debug = 2         # symbols are nice and they don't increase the size on Flash
+lto = true        # better optimizations
+opt-level = "z"   # smaller optimizations
+
+[profile.dev]
+opt-level = 1 # no optimizations was just too painful in terms of flash size
+
+[workspace.dependencies]
+anyhow      = { version = "1.0.31", default-features = false, features = ["std"] }
+clap        = { version = "3.0.14", default-features = false, features = ["std", "derive"] }
+cortex-m    = { version = "0.7",    default-features = false, features = ["inline-asm"] }
+cortex-m-rt = { version = "0.6.12", default-features = false }
+stm32h7     = { version = "0.14",   default-features = false }
+
+# Dependencies pulled from upstream hubris repo
+# todo: on the `james/fernweh` branch, see
+# https://github.com/oxidecomputer/hubris/pull/2809
+build-util          = { git = "https://github.com/oxidecomputer/hubris", rev = "a481f4d8f" }
+drv-stm32h7-startup = { git = "https://github.com/oxidecomputer/hubris", rev = "a481f4d8f" }
+kern                = { git = "https://github.com/oxidecomputer/hubris", rev = "a481f4d8f" }
+userlib             = { git = "https://github.com/oxidecomputer/hubris", rev = "a481f4d8f" }
+xtask               = { git = "https://github.com/oxidecomputer/hubris", rev = "a481f4d8f" }
+
+[workspace.lints.rust]
+elided_lifetimes_in_paths = "warn"

@@ -1,0 +1,17 @@
+# The memories used by this project, copied from Hubris's
+# `chips/stm32h7/memory.toml`.
+
+# Flash sections are mapped into flash bank 1 (of 2).
+[[flash]]
+address = 0x08000000
+size = 1048576
+read = true
+execute = true
+
+# AXI SRAM is a 512 kiB bank, turned on by default by the stm32h7 startup code.
+[[axi_sram]]
+address = 0x24000000
+size = 524288
+read = true
+write = true
+execute = false  # let's assume XN until proven otherwise

@@ -1,0 +1,8 @@
+[toolchain]
+# NOTE: Only the *project*'s toolchain, specified here, is used! The toolchain
+# from the upstream hubris project is ignored. You should *probably* match the
+# toolchain used upstream, as that has been tested.
+channel = "1.99.1"
+targets = [ "thumbv7em-none-eabihf" ]
+profile = "minimal"
+components = [ "clippy", "rustfmt" ]

@@ -1,0 +1,33 @@
+name        = "nucleo-blinky"
+target      = "thumbv7em-none-eabihf"
+board       = "nucleo-h753zi"
+chip        = "../../chips/stm32h7"
+default-ram = "axi_sram"
+stacksize   = 896
+
+[kernel]
+name = "app-nucleo-blinky"
+requires = {flash = 24736, ram = 1696}
+
+# Use jefe as-defined in the hubris repo
+[tasks.jefe]
+name = "task-jefe"
+workspace = "hubris" # <- this is how you say "use from upstream"
+priority = 0
+start = true
+stacksize = 2000
+notifications = ["fault", "timer"]
+
+# Local task, not from upstream
+[tasks.blinky]
+name = "task-blinky"
+priority = 1
+start = true
+uses = ["rcc", "gpios"]
+
+[tasks.idle]
+name = "task-idle"
+workspace = "hubris"
+priority = 2
+stacksize = 256
+start = true
