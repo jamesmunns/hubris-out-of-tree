@@ -5,7 +5,7 @@ version = 4
 [[package]]
 name = "abi"
 version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/hubris?rev=a481f4d8f#a481f4d8ff11ac3438548be2a9330a4b6277770f"
+source = "git+https://github.com/oxidecomputer/hubris?rev=92e980e71#92e980e712cca42dcbca1c1b9428f04428ecb90e"
 dependencies = [
  "bitflags 2.13.2",
  "byteorder",
@@ -122,7 +122,7 @@ dependencies = [
 [[package]]
 name = "armv6m-atomic-hack"
 version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/hubris?rev=a481f4d8f#a481f4d8ff11ac3438548be2a9330a4b6277770f"
+source = "git+https://github.com/oxidecomputer/hubris?rev=92e980e71#92e980e712cca42dcbca1c1b9428f04428ecb90e"
 dependencies = [
  "build-util",
 ]
@@ -130,7 +130,7 @@ dependencies = [
 [[package]]
 name = "armv8-m-mpu"
 version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/hubris?rev=a481f4d8f#a481f4d8ff11ac3438548be2a9330a4b6277770f"
+source = "git+https://github.com/oxidecomputer/hubris?rev=92e980e71#92e980e712cca42dcbca1c1b9428f04428ecb90e"
 dependencies = [
  "cortex-m",
 ]
@@ -147,7 +147,7 @@ dependencies = [
 [[package]]
 name = "asmcheck"
 version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/hubris?rev=a481f4d8f#a481f4d8ff11ac3438548be2a9330a4b6277770f"
+source = "git+https://github.com/oxidecomputer/hubris?rev=92e980e71#92e980e712cca42dcbca1c1b9428f04428ecb90e"
 dependencies = [
  "anyhow",
  "build-elf",
@@ -305,7 +305,7 @@ dependencies = [
 [[package]]
 name = "build-elf"
 version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/hubris?rev=a481f4d8f#a481f4d8ff11ac3438548be2a9330a4b6277770f"
+source = "git+https://github.com/oxidecomputer/hubris?rev=92e980e71#92e980e712cca42dcbca1c1b9428f04428ecb90e"
 dependencies = [
  "anyhow",
  "goblin",
@@ -315,7 +315,7 @@ dependencies = [
 [[package]]
 name = "build-fpga-regmap"
 version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/hubris?rev=a481f4d8f#a481f4d8ff11ac3438548be2a9330a4b6277770f"
+source = "git+https://github.com/oxidecomputer/hubris?rev=92e980e71#92e980e712cca42dcbca1c1b9428f04428ecb90e"
 dependencies = [
  "anyhow",
  "build-util",
@@ -332,7 +332,7 @@ dependencies = [
 [[package]]
 name = "build-i2c"
 version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/hubris?rev=a481f4d8f#a481f4d8ff11ac3438548be2a9330a4b6277770f"
+source = "git+https://github.com/oxidecomputer/hubris?rev=92e980e71#92e980e712cca42dcbca1c1b9428f04428ecb90e"
 dependencies = [
  "anyhow",
  "build-util",
@@ -349,7 +349,7 @@ dependencies = [
 [[package]]
 name = "build-kconfig"
 version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/hubris?rev=a481f4d8f#a481f4d8ff11ac3438548be2a9330a4b6277770f"
+source = "git+https://github.com/oxidecomputer/hubris?rev=92e980e71#92e980e712cca42dcbca1c1b9428f04428ecb90e"
 dependencies = [
  "bitflags 2.13.2",
  "serde",
@@ -358,7 +358,7 @@ dependencies = [
 [[package]]
 name = "build-util"
 version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/hubris?rev=a481f4d8f#a481f4d8ff11ac3438548be2a9330a4b6277770f"
+source = "git+https://github.com/oxidecomputer/hubris?rev=92e980e71#92e980e712cca42dcbca1c1b9428f04428ecb90e"
 dependencies = [
  "anyhow",
  "indexmap 1.9.3",
@@ -403,7 +403,7 @@ dependencies = [
 [[package]]
 name = "call_rustfmt"
 version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/hubris?rev=a481f4d8f#a481f4d8ff11ac3438548be2a9330a4b6277770f"
+source = "git+https://github.com/oxidecomputer/hubris?rev=92e980e71#92e980e712cca42dcbca1c1b9428f04428ecb90e"
 dependencies = [
  "anyhow",
 ]
@@ -973,7 +973,7 @@ dependencies = [
 [[package]]
 name = "drv-stm32h7-startup"
 version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/hubris?rev=a481f4d8f#a481f4d8ff11ac3438548be2a9330a4b6277770f"
+source = "git+https://github.com/oxidecomputer/hubris?rev=92e980e71#92e980e712cca42dcbca1c1b9428f04428ecb90e"
 dependencies = [
  "cortex-m",
  "cortex-m-rt",
@@ -1209,7 +1209,7 @@ checksum = "e4eba85ea1d0a966a983acd07deee566e67395d2d96b6fb39e62b5a833f1eb0b"
 [[package]]
 name = "gnarle"
 version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/hubris?rev=a481f4d8f#a481f4d8ff11ac3438548be2a9330a4b6277770f"
+source = "git+https://github.com/oxidecomputer/hubris?rev=92e980e71#92e980e712cca42dcbca1c1b9428f04428ecb90e"
 
 [[package]]
 name = "goblin"
@@ -1340,7 +1340,7 @@ checksum = "7f24254aa9a54b5c858eaee2f5bccdb46aaf0e486a595ed5fd8f86ba55232a70"
 [[package]]
 name = "hostcall"
 version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/hubris?rev=a481f4d8f#a481f4d8ff11ac3438548be2a9330a4b6277770f"
+source = "git+https://github.com/oxidecomputer/hubris?rev=92e980e71#92e980e712cca42dcbca1c1b9428f04428ecb90e"
 dependencies = [
  "abi",
  "cobs 0.5.1",
@@ -1696,7 +1696,7 @@ dependencies = [
 [[package]]
 name = "kern"
 version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/hubris?rev=a481f4d8f#a481f4d8ff11ac3438548be2a9330a4b6277770f"
+source = "git+https://github.com/oxidecomputer/hubris?rev=92e980e71#92e980e712cca42dcbca1c1b9428f04428ecb90e"
 dependencies = [
  "abi",
  "anyhow",
@@ -1727,7 +1727,7 @@ dependencies = [
 [[package]]
 name = "kerncore"
 version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/hubris?rev=a481f4d8f#a481f4d8ff11ac3438548be2a9330a4b6277770f"
+source = "git+https://github.com/oxidecomputer/hubris?rev=92e980e71#92e980e712cca42dcbca1c1b9428f04428ecb90e"
 
 [[package]]
 name = "lazy_static"
@@ -1792,7 +1792,7 @@ checksum = "5d15f86d12da44cd8d4ec3c73984537eb7f4cadcb9776a575a0a8a05ca11005c"
 [[package]]
 name = "lpc55-rom-data"
 version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/hubris?rev=a481f4d8f#a481f4d8ff11ac3438548be2a9330a4b6277770f"
+source = "git+https://github.com/oxidecomputer/hubris?rev=92e980e71#92e980e712cca42dcbca1c1b9428f04428ecb90e"
 
 [[package]]
 name = "lpc55_areas"
@@ -2100,12 +2100,12 @@ dependencies = [
 [[package]]
 name = "phash"
 version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/hubris?rev=a481f4d8f#a481f4d8ff11ac3438548be2a9330a4b6277770f"
+source = "git+https://github.com/oxidecomputer/hubris?rev=92e980e71#92e980e712cca42dcbca1c1b9428f04428ecb90e"
 
 [[package]]
 name = "phash-gen"
 version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/hubris?rev=a481f4d8f#a481f4d8ff11ac3438548be2a9330a4b6277770f"
+source = "git+https://github.com/oxidecomputer/hubris?rev=92e980e71#92e980e712cca42dcbca1c1b9428f04428ecb90e"
 dependencies = [
  "anyhow",
  "phash",
@@ -3065,7 +3065,7 @@ dependencies = [
 [[package]]
 name = "toml-patch"
 version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/hubris?rev=a481f4d8f#a481f4d8ff11ac3438548be2a9330a4b6277770f"
+source = "git+https://github.com/oxidecomputer/hubris?rev=92e980e71#92e980e712cca42dcbca1c1b9428f04428ecb90e"
 dependencies = [
  "anyhow",
  "toml_edit 0.23.10+spec-1.0.0",
@@ -3074,7 +3074,7 @@ dependencies = [
 [[package]]
 name = "toml-task"
 version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/hubris?rev=a481f4d8f#a481f4d8ff11ac3438548be2a9330a4b6277770f"
+source = "git+https://github.com/oxidecomputer/hubris?rev=92e980e71#92e980e712cca42dcbca1c1b9428f04428ecb90e"
 dependencies = [
  "anyhow",
  "indexmap 1.9.3",
@@ -3190,7 +3190,7 @@ checksum = "ebc1c04c71510c7f702b52b7c350734c9ff1295c464a03335b00bb84fc54f853"
 [[package]]
 name = "unwrap-lite"
 version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/hubris?rev=a481f4d8f#a481f4d8ff11ac3438548be2a9330a4b6277770f"
+source = "git+https://github.com/oxidecomputer/hubris?rev=92e980e71#92e980e712cca42dcbca1c1b9428f04428ecb90e"
 
 [[package]]
 name = "url"
@@ -3207,7 +3207,7 @@ dependencies = [
 [[package]]
 name = "userlib"
 version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/hubris?rev=a481f4d8f#a481f4d8ff11ac3438548be2a9330a4b6277770f"
+source = "git+https://github.com/oxidecomputer/hubris?rev=92e980e71#92e980e712cca42dcbca1c1b9428f04428ecb90e"
 dependencies = [
  "abi",
  "armv6m-atomic-hack",
@@ -3228,7 +3228,7 @@ dependencies = [
 [[package]]
 name = "userlib-units"
 version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/hubris?rev=a481f4d8f#a481f4d8ff11ac3438548be2a9330a4b6277770f"
+source = "git+https://github.com/oxidecomputer/hubris?rev=92e980e71#92e980e712cca42dcbca1c1b9428f04428ecb90e"
 dependencies = [
  "zerocopy",
  "zerocopy-derive",
@@ -3574,7 +3574,7 @@ dependencies = [
 [[package]]
 name = "xtask"
 version = "1.0.0"
-source = "git+https://github.com/oxidecomputer/hubris?rev=a481f4d8f#a481f4d8ff11ac3438548be2a9330a4b6277770f"
+source = "git+https://github.com/oxidecomputer/hubris?rev=92e980e71#92e980e712cca42dcbca1c1b9428f04428ecb90e"
 dependencies = [
  "abi",
  "anyhow",

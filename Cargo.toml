@@ -29,11 +29,15 @@ stm32h7     = { version = "0.14",   default-features = false }
 # Dependencies pulled from upstream hubris repo
 # todo: on the `james/fernweh` branch, see
 # https://github.com/oxidecomputer/hubris/pull/2809
-build-util          = { git = "https://github.com/oxidecomputer/hubris", rev = "a481f4d8f" }
-drv-stm32h7-startup = { git = "https://github.com/oxidecomputer/hubris", rev = "a481f4d8f" }
-kern                = { git = "https://github.com/oxidecomputer/hubris", rev = "a481f4d8f" }
-userlib             = { git = "https://github.com/oxidecomputer/hubris", rev = "a481f4d8f" }
-xtask               = { git = "https://github.com/oxidecomputer/hubris", rev = "a481f4d8f" }
+#
+# The `kern` crate is used to define the upstream hubris workspace that is used.
+# All other "core" crates must use the *exact* same version that the `kern`
+# crate uses.
+kern                = { git = "https://github.com/oxidecomputer/hubris", rev = "92e980e71" }
+build-util          = { git = "https://github.com/oxidecomputer/hubris", rev = "92e980e71" }
+drv-stm32h7-startup = { git = "https://github.com/oxidecomputer/hubris", rev = "92e980e71" }
+userlib             = { git = "https://github.com/oxidecomputer/hubris", rev = "92e980e71" }
+xtask               = { git = "https://github.com/oxidecomputer/hubris", rev = "92e980e71" }
 
 [workspace.lints.rust]
 elided_lifetimes_in_paths = "warn"
